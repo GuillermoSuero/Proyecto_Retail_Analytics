@@ -34,49 +34,6 @@ Este proyecto implementa una plataforma analítica **End-to-End** para una caden
 
 Diseñado para resolver la fragmentación de datos y la falta de normalización financiera cross-country, el pipeline procesa la información transaccional y maestra a través de una arquitectura por capas **Medallion (Bronze → Silver → Gold)** construida en Python con **Polars** (procesamiento multithread y optimizado para grandes volúmenes), carga por lotes hacia **PostgreSQL/SQL Server**, modelado dimensional en **Esquema Estrella** y explotación ejecutiva en **Power BI**.
 
-```
-┌──────────────────────────────────────────────────────────┐
-| [ Excel / CSV Sources ] + [ FX API (exchangerate.host) ] |
-└──────────────────────────────────────────────────────────┘
-                             │
-              (Lectura multithread con Polars)
-                             │
-                             ▼
-┌──────────────────────────────────────────────────────────┐
-│   CAPA BRONZE : Ingesta Cruda en Parquet + Metadata      │ 
-└──────────────────────────────────────────────────────────┘
-                             |
-      (Limpieza UTF-8, Deduplicación, Tipado, FX Match)
-                             |
-                             ▼ 
-┌──────────────────────────────────────────────────────────┐
-│   CAPA SILVER : Entidades Limpias y Montos *_usd         │
-└──────────────────────────────────────────────────────────┘
-                             |
-        (Generación SKs, Dimensiones y Fact Table)
-                             |
-                             ▼ 
-┌──────────────────────────────────────────────────────────┐
-│   CAPA GOLD   : Esquema Estrella en Parquet              │
-└──────────────────────────────────────────────────────────┘
-                             |
-           (Carga por Lotes / Chunksize / COPY)
-                             |
-                             ▼ 
-┌──────────────────────────────────────────────────────────┐
-│   BASE DE DATOS SQL (PostgreSQL / SQL Server)            │
-│     ├── Fact: fact_transactions                          │
-│     ├── Dims: dim_customers, dim_products, dim_stores,etc│
-│     └── Views: vw_ventas_por_pais, vw_rentabilidad,etc   │
-└──────────────────────────────────────────────────────────┘
-                             |
-            (Conexión Nativa + Modelado DAX)
-                             |
-                             ▼  
-┌──────────────────────────────────────────────────────────┐
-│        POWER BI : Dashboards Ejecutivos Multimoneda      |
-└──────────────────────────────────────────────────────────┘
-```
 ## Diagrama de proceso
 ```mermaid
 flowchart TD

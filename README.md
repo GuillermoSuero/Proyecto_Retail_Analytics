@@ -35,51 +35,9 @@ Este proyecto implementa una plataforma analítica **End-to-End** para una caden
 Diseñado para resolver la fragmentación de datos y la falta de normalización financiera cross-country, el pipeline procesa la información transaccional y maestra a través de una arquitectura por capas **Medallion (Bronze → Silver → Gold)** construida en Python con **Polars** (procesamiento multithread y optimizado para grandes volúmenes), carga por lotes hacia **PostgreSQL/SQL Server**, modelado dimensional en **Esquema Estrella** y explotación ejecutiva en **Power BI**.
 
 ## Diagrama de proceso
-```mermaid
-flowchart TD
-    %% Global Styling
-    classDef source fill:#EBF3FB,stroke:#1E56A0,stroke-width:1.5px,color:#0F172A,font-weight:600;
-    classDef bronze fill:#F6ECE4,stroke:#9C4221,stroke-width:1.5px,color:#0F172A;
-    classDef silver fill:#EEF2F6,stroke:#4B5563,stroke-width:1.5px,color:#0F172A;
-    classDef gold fill:#FEF9C3,stroke:#A16207,stroke-width:1.5px,color:#0F172A;
-    classDef dw fill:#E0E7FF,stroke:#3730A3,stroke-width:1.5px,color:#0F172A;
-    classDef bi fill:#FEF3C7,stroke:#D97706,stroke-width:1.5px,color:#0F172A;
-    classDef action fill:#FFFFFF,stroke:#64748B,stroke-dasharray: 4 4,color:#334155,font-size:12px;
-
-    F1[("<b>1. INGESTION SOURCES</b><br> a.📄 Files (Excel / CSV) <br> b.🌐 FX API")]:::source
-
-    E1["⚡ Multi-threading Ingestion<br><code>Polars + ThreadPoolExecutor</code>"]:::action
-
-    B1["<b>2. RAW LAKEHOUSE LAYER</b><br>🥉 Bronze Stage (Parquet)<br>• Data inmutable tal cual llega<br>• Metadata: <code>_ingested_at</code>, <code>_source</code>"]:::bronze
-
-    T1["🧹 Cleaning & Currency Alignment<br><code>cleaner.py</code> (UTF-8, deduplicación, tipos)<br><code>currency.py</code> (Normalización a USD)"]:::action
-
-    S1["<b>3. CONFORMED ENTITIES LAYER</b><br>🥈 Silver Stage (Parquet)<br>• Entidades normalizadas y tipadas<br>• Columnas calculadas <code>*_usd</code>"]:::silver
-
-    T2["🧩 Dimensional Modeling Engine<br><code>modeller.py</code> (Generación de Surrogate Keys)"]:::action
-
-    G1["<b>4. CURATED ANALYTICAL LAYER</b><br>🥇 Gold Stage (Parquet)<br>• 1 Fact: <code>fact_transactions</code><br>• 7 Dims: Customer, Product, Store, Date..."]:::gold
-
-    L1["🚀 Chunked Batch Loader<br><code>loader.py</code> (TRUNCATE + INSERT / COPY)"]:::action
-
-    DW["<b>5. SERVING DATA WAREHOUSE</b><br>🗄️ PostgreSQL / SQL Server<br>• Índices B-Tree en FKs y Fechas<br>• Vistas Analíticas (<code>vw_*_kpis</code>)"]:::dw
-
-    B_CON["🔌 Direct Connect / Import<br>Modelado DAX & Time Intelligence"]:::action
-
-    PBI["<b>6. EXECUTIVE BI LAYER</b><br>📊 Power BI Dashboards<br>• Ventas & Rentabilidad Cross-Currency<br>• Campañas, Tiendas y Staffing"]:::bi
-
-    F1 --> E1
-    E1 --> B1
-    B1 --> T1
-    T1 --> S1
-    S1 --> T2
-    T2 --> G1
-    G1 --> L1
-    L1 --> DW
-    DW --> B_CON
-    B_CON --> PBI
-
-```
+<p align="center">
+  <img src="assets/diagrama_pipeline.svg" alt="Pipeline de datos End-to-End" width="100%">
+</p>
 ---
 
 ## Contexto y Problemática de Negocio
@@ -115,104 +73,9 @@ La ingeniería del proyecto sigue el patrón de **Arquitectura Medallion**, aisl
 
 El esquema estrella en la capa **Gold** desacopla las métricas transaccionales de los atributos descriptivos para garantizar alto rendimiento analítico:
 
-```mermaid
-erDiagram
-    DIM_CUSTOMERS ||--o{ FACT_TRANSACTIONS : "1:N"
-    DIM_PRODUCTS ||--o{ FACT_TRANSACTIONS : "1:N"
-    DIM_STORES ||--o{ FACT_TRANSACTIONS : "1:N"
-    DIM_EMPLOYEES ||--o{ FACT_TRANSACTIONS : "1:N"
-    DIM_DISCOUNTS ||--o{ FACT_TRANSACTIONS : "1:N"
-    DIM_DATE ||--o{ FACT_TRANSACTIONS : "1:N"
-    DIM_CURRENCY ||--o{ FACT_TRANSACTIONS : "1:N"
-
-    FACT_TRANSACTIONS {
-        int transaction_sk PK
-        int customer_sk FK
-        int product_sk FK
-        int store_sk FK
-        int employee_sk FK
-        int discount_sk FK
-        int date_key FK
-        int currency_sk FK
-        int quantity
-        decimal unit_price_local
-        decimal discount_amount_local
-        decimal line_total_local
-        decimal invoice_total_local
-        decimal unit_price_usd
-        decimal discount_amount_usd
-        decimal line_total_usd
-        decimal invoice_total_usd
-    }
-
-    DIM_CUSTOMERS {
-        int customer_sk PK
-        varchar customer_id
-        varchar full_name
-        varchar email
-        varchar city
-        varchar country
-        varchar gender
-        date birth_date
-    }
-
-    DIM_PRODUCTS {
-        int product_sk PK
-        varchar product_id
-        varchar category
-        varchar sub_category
-        varchar color
-        varchar size
-        decimal production_cost_usd
-    }
-
-    DIM_STORES {
-        int store_sk PK
-        varchar store_id
-        varchar country
-        varchar city
-        int employee_count
-        decimal latitude
-        decimal longitude
-    }
-
-    DIM_EMPLOYEES {
-        int employee_sk PK
-        varchar employee_id
-        varchar store_id
-        varchar full_name
-        varchar position
-    }
-
-    DIM_DISCOUNTS {
-        int discount_sk PK
-        varchar category
-        varchar sub_category
-        date start_date
-        date end_date
-        decimal discount_pct
-        varchar campaign_name
-    }
-
-    DIM_DATE {
-        int date_key PK
-        date full_date
-        int year
-        int quarter
-        int month
-        varchar month_name
-        int day
-        varchar day_of_week
-        boolean is_weekend
-    }
-
-    DIM_CURRENCY {
-        int currency_sk PK
-        varchar currency_code
-        date rate_date
-        decimal exchange_rate_to_usd
-    }
-```
+<p align="center">
+  <img src="assets/diagrama_modelo_estrella.svg" alt="Modelo dimensional en esquema estrella" width="100%">
+</p>
 
 ---
 
@@ -220,7 +83,7 @@ erDiagram
 
 Dado que las ventas se registran en `USD`, `EUR`, `CNY` y `GBP`, el módulo `src/transform/currency.py` resuelve la normalización financiera:
 
-$$	ext{Line Total USD} = 	ext{Line Total Local} 	imes 	ext{FX Rate}(	ext{Moneda}, 	ext{Fecha})$$
+$$\text{Line Total USD} = \text{Line Total Local} \times \text{FX Rate}(\text{Moneda}, \text{Fecha})$$
 
 - **Mapeo exacto:** Cruce diario/mensual contra cotizaciones históricas obtenidas vía API FX.
 - **Doble Perspectiva:** La capa Gold preserva tanto el importe original en moneda local (auditoría/operación local) como el importe estandarizado en USD (consolidación ejecutiva).
@@ -286,9 +149,9 @@ Proyecto_Retail_Analytics/
 ├── powerbi/
 │   └── retail_analytics.pbix       # Archivo de Power BI con modelo y dashboards
 │
-├── diagrams/                       # Diagramas de arquitectura y modelo de datos
-│   ├── arquitectura.png
-│   └── modelo_estrella.png
+├── assets/                         # Diagramas del README (SVG)
+│   ├── diagrama_pipeline.svg
+│   └── diagrama_modelo_estrella.svg
 │
 └── docs/                           # Documentación de alcance y requerimientos
     └── documento_alcance.docx

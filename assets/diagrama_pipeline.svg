@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="sombra" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#94A3B8"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="539" rx="18" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="40" y="46" fill="#0F172A" font-size="21" font-weight="700">Pipeline de datos End-to-End</text>
+  <text x="40" y="70" fill="#64748B" font-size="13.5">Arquitectura Medallion: de archivos fuente a tableros ejecutivos en Power BI</text>
+  <rect x="486" y="98" width="688" height="190" rx="16" fill="#B45309" fill-opacity="0.05" stroke="#B45309" stroke-opacity="0.45" stroke-dasharray="6 6"/><text x="504" y="122" fill="#B45309" font-size="11.5" font-weight="700" letter-spacing="1.2">LAKEHOUSE EN PARQUET</text>
+  <g filter="url(#sombra)"><rect x="40" y="142" width="200" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="40" y="156" width="4" height="104" rx="2" fill="#475569"/>
+  <g transform="translate(58,158)"><rect width="34" height="34" rx="9.0" fill="#475569" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></g></g>
+  <text x="224" y="168" fill="#475569" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">01</text>
+  <text x="104" y="180" fill="#0F172A" font-size="15" font-weight="700">Fuentes</text>
+  <text x="60" y="212" fill="#475569" font-size="12.5">Excel / CSV</text>
+  <text x="60" y="231" fill="#475569" font-size="12.5">API de tipos de cambio</text>
+  <g filter="url(#sombra)"><rect x="270" y="142" width="200" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="270" y="156" width="4" height="104" rx="2" fill="#0891B2"/>
+  <g transform="translate(288,158)"><rect width="34" height="34" rx="9.0" fill="#0891B2" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#0891B2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/><circle cx="12" cy="12" r="6.5"/></g></g>
+  <text x="454" y="168" fill="#0891B2" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">02</text>
+  <text x="334" y="180" fill="#0F172A" font-size="15" font-weight="700">Ingesta</text>
+  <text x="290" y="212" fill="#475569" font-size="12.5">Polars</text>
+  <text x="290" y="231" fill="#475569" font-size="12.5">ThreadPoolExecutor</text>
+  <path d="M240,208.0 L270,208.0" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <g filter="url(#sombra)"><rect x="500" y="142" width="200" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="500" y="156" width="4" height="104" rx="2" fill="#B45309"/>
+  <g transform="translate(518,158)"><rect width="34" height="34" rx="9.0" fill="#B45309" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#B45309" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></g></g>
+  <text x="684" y="168" fill="#B45309" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">03</text>
+  <text x="564" y="180" fill="#0F172A" font-size="15" font-weight="700">Bronze</text>
+  <text x="520" y="212" fill="#475569" font-size="12.5">Parquet crudo</text>
+  <text x="520" y="231" fill="#475569" font-size="12.5">_ingested_at · _source</text>
+  <path d="M470,208.0 L500,208.0" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <g filter="url(#sombra)"><rect x="730" y="142" width="200" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="730" y="156" width="4" height="104" rx="2" fill="#0D9488"/>
+  <g transform="translate(748,158)"><rect width="34" height="34" rx="9.0" fill="#0D9488" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></g></g>
+  <text x="914" y="168" fill="#0D9488" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">04</text>
+  <text x="794" y="180" fill="#0F172A" font-size="15" font-weight="700">Limpieza y FX</text>
+  <text x="750" y="212" fill="#475569" font-size="12.5">cleaner.py</text>
+  <text x="750" y="231" fill="#475569" font-size="12.5">currency.py → USD</text>
+  <path d="M700,208.0 L730,208.0" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <g filter="url(#sombra)"><rect x="960" y="142" width="200" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="960" y="156" width="4" height="104" rx="2" fill="#64748B"/>
+  <g transform="translate(978,158)"><rect width="34" height="34" rx="9.0" fill="#64748B" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></g></g>
+  <text x="1144" y="168" fill="#64748B" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">05</text>
+  <text x="1024" y="180" fill="#0F172A" font-size="15" font-weight="700">Silver</text>
+  <text x="980" y="212" fill="#475569" font-size="12.5">Entidades tipadas</text>
+  <text x="980" y="231" fill="#475569" font-size="12.5">Columnas *_usd</text>
+  <path d="M930,208.0 L960,208.0" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <g filter="url(#sombra)"><rect x="40" y="350" width="200" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="40" y="364" width="4" height="104" rx="2" fill="#7C3AED"/>
+  <g transform="translate(58,366)"><rect width="34" height="34" rx="9.0" fill="#7C3AED" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 4v16"/></g></g>
+  <text x="224" y="376" fill="#7C3AED" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">06</text>
+  <text x="104" y="388" fill="#0F172A" font-size="15" font-weight="700">Modelado</text>
+  <text x="60" y="420" fill="#475569" font-size="12.5">modeller.py</text>
+  <text x="60" y="439" fill="#475569" font-size="12.5">Llaves subrogadas</text>
+  <g filter="url(#sombra)"><rect x="270" y="350" width="200" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="270" y="364" width="4" height="104" rx="2" fill="#CA8A04"/>
+  <g transform="translate(288,366)"><rect width="34" height="34" rx="9.0" fill="#CA8A04" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#CA8A04" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></g></g>
+  <text x="454" y="376" fill="#CA8A04" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">07</text>
+  <text x="334" y="388" fill="#0F172A" font-size="15" font-weight="700">Gold</text>
+  <text x="290" y="420" fill="#475569" font-size="12.5">1 tabla de hechos</text>
+  <text x="290" y="439" fill="#475569" font-size="12.5">7 dimensiones</text>
+  <path d="M240,416.0 L270,416.0" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <g filter="url(#sombra)"><rect x="500" y="350" width="200" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="500" y="364" width="4" height="104" rx="2" fill="#2563EB"/>
+  <g transform="translate(518,366)"><rect width="34" height="34" rx="9.0" fill="#2563EB" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4M7.5 8.5L12 4l4.5 4.5"/><path d="M5 15v4h14v-4"/></g></g>
+  <text x="684" y="376" fill="#2563EB" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">08</text>
+  <text x="564" y="388" fill="#0F172A" font-size="15" font-weight="700">Carga</text>
+  <text x="520" y="420" fill="#475569" font-size="12.5">loader.py</text>
+  <text x="520" y="439" fill="#475569" font-size="12.5">TRUNCATE + INSERT</text>
+  <path d="M470,416.0 L500,416.0" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <g filter="url(#sombra)"><rect x="730" y="350" width="200" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="730" y="364" width="4" height="104" rx="2" fill="#4F46E5"/>
+  <g transform="translate(748,366)"><rect width="34" height="34" rx="9.0" fill="#4F46E5" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#4F46E5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></g></g>
+  <text x="914" y="376" fill="#4F46E5" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">09</text>
+  <text x="794" y="388" fill="#0F172A" font-size="15" font-weight="700">Data Warehouse</text>
+  <text x="750" y="420" fill="#475569" font-size="12.5">PostgreSQL / SQL Server</text>
+  <text x="750" y="439" fill="#475569" font-size="12.5">Vistas vw_*_kpis</text>
+  <path d="M700,416.0 L730,416.0" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <g filter="url(#sombra)"><rect x="960" y="350" width="200" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="960" y="364" width="4" height="104" rx="2" fill="#D97706"/>
+  <g transform="translate(978,366)"><rect width="34" height="34" rx="9.0" fill="#D97706" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#D97706" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><rect x="6" y="11" width="3" height="7" rx="0.6"/><rect x="11" y="6" width="3" height="12" rx="0.6"/><rect x="16" y="9" width="3" height="9" rx="0.6"/></g></g>
+  <text x="1144" y="376" fill="#D97706" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">10</text>
+  <text x="1024" y="388" fill="#0F172A" font-size="15" font-weight="700">Power BI</text>
+  <text x="980" y="420" fill="#475569" font-size="12.5">Ventas · campañas</text>
+  <text x="980" y="439" fill="#475569" font-size="12.5">Tiendas y personal</text>
+  <path d="M930,416.0 L960,416.0" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <path d="M1060.0,274 L1060.0,302.0 Q1060.0,312 1050.0,312.0 L150.0,312.0 Q140.0,312 140.0,322.0 L140.0,350" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <rect x="40" y="505" width="10" height="10" rx="3" fill="#B45309"/>
+  <text x="56" y="514" fill="#475569" font-size="12.5">Bronze · datos crudos</text>
+  <rect x="217" y="505" width="10" height="10" rx="3" fill="#64748B"/>
+  <text x="233" y="514" fill="#475569" font-size="12.5">Silver · datos limpios</text>
+  <rect x="401" y="505" width="10" height="10" rx="3" fill="#CA8A04"/>
+  <text x="417" y="514" fill="#475569" font-size="12.5">Gold · modelo estrella</text>
+</svg>

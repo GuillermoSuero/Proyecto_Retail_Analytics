@@ -9,7 +9,7 @@
     
   </defs>
   <rect x="0.5" y="0.5" width="1199" height="769" rx="18" fill="#F8FAFC" stroke="#E2E8F0"/>
-  <text x="40" y="46" fill="#0F172A" font-size="21" font-weight="700">Modelo dimensional · esquema estrella</text>
+  <text x="40" y="46" fill="#0F172A" font-size="21" font-weight="700">Modelo de datos</text>
   <text x="40" y="70" fill="#64748B" font-size="13.5">Capa Gold: una tabla de hechos de transacciones y siete dimensiones</text>
   <path d="M300,152 C377.5,152 377.5,176 455,176" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-opacity="0.8"/><circle cx="300" cy="152" r="3.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.6"/><circle cx="455" cy="176" r="3.5" fill="#94A3B8"/>
   <path d="M300,370 C377.5,370 377.5,200 455,200" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-opacity="0.8"/><circle cx="300" cy="370" r="3.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.6"/><circle cx="455" cy="200" r="3.5" fill="#94A3B8"/>

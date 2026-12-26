@@ -9,7 +9,7 @@
     
   </defs>
   <rect x="0.5" y="0.5" width="1199" height="539" rx="18" fill="#F8FAFC" stroke="#E2E8F0"/>
-  <text x="40" y="46" fill="#0F172A" font-size="21" font-weight="700">Pipeline de datos End-to-End</text>
+  <text x="40" y="46" fill="#0F172A" font-size="21" font-weight="700">Arquitectura de la solución</text>
   <text x="40" y="70" fill="#64748B" font-size="13.5">Arquitectura Medallion: de archivos fuente a tableros ejecutivos en Power BI</text>
   <rect x="486" y="98" width="688" height="190" rx="16" fill="#B45309" fill-opacity="0.05" stroke="#B45309" stroke-opacity="0.45" stroke-dasharray="6 6"/><text x="504" y="122" fill="#B45309" font-size="11.5" font-weight="700" letter-spacing="1.2">LAKEHOUSE EN PARQUET</text>
   <g filter="url(#sombra)"><rect x="40" y="142" width="200" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
@@ -39,7 +39,7 @@
   <rect x="730" y="156" width="4" height="104" rx="2" fill="#0D9488"/>
   <g transform="translate(748,158)"><rect width="34" height="34" rx="9.0" fill="#0D9488" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></g></g>
   <text x="914" y="168" fill="#0D9488" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">04</text>
-  <text x="794" y="180" fill="#0F172A" font-size="15" font-weight="700">Limpieza y FX</text>
+  <text x="794" y="180" fill="#0F172A" font-size="15" font-weight="700">Limpieza FX</text>
   <text x="750" y="212" fill="#475569" font-size="12.5">cleaner.py</text>
   <text x="750" y="231" fill="#475569" font-size="12.5">currency.py → USD</text>
   <path d="M700,208.0 L730,208.0" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
@@ -78,7 +78,7 @@
   <rect x="730" y="364" width="4" height="104" rx="2" fill="#4F46E5"/>
   <g transform="translate(748,366)"><rect width="34" height="34" rx="9.0" fill="#4F46E5" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#4F46E5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></g></g>
   <text x="914" y="376" fill="#4F46E5" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">09</text>
-  <text x="794" y="388" fill="#0F172A" font-size="15" font-weight="700">Data Warehouse</text>
+  <text x="794" y="388" fill="#0F172A" font-size="15" font-weight="700">Warehouse</text>
   <text x="750" y="420" fill="#475569" font-size="12.5">PostgreSQL / SQL Server</text>
   <text x="750" y="439" fill="#475569" font-size="12.5">Vistas vw_*_kpis</text>
   <path d="M700,416.0 L730,416.0" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>

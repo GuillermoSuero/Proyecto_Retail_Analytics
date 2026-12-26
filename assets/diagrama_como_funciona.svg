@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="sombra" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#94A3B8"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="369" rx="18" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="40" y="46" fill="#0F172A" font-size="21" font-weight="700">Cómo funciona</text>
+  <text x="40" y="70" fill="#64748B" font-size="13.5">Las ventas de cada país se limpian y se llevan a una sola moneda antes de compararlas</text>
+  <g filter="url(#sombra)"><rect x="40" y="112" width="240" height="196" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="40" y="126" width="4" height="168" rx="2" fill="#475569"/>
+  <g transform="translate(58,128)"><rect width="34" height="34" rx="9.0" fill="#475569" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></g></g>
+  <text x="104" y="150" fill="#0F172A" font-size="15" font-weight="700">Datos de origen</text>
+  <text x="60" y="182" fill="#475569" font-size="12.5">Ventas y devoluciones</text>
+  <text x="60" y="201" fill="#475569" font-size="12.5">Tiendas y empleados</text>
+  <text x="60" y="220" fill="#475569" font-size="12.5">Productos y descuentos</text>
+  <text x="60" y="239" fill="#475569" font-size="12.5">Tipos de cambio</text>
+  <g filter="url(#sombra)"><rect x="340" y="100" width="250" height="104" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="340" y="114" width="4" height="76" rx="2" fill="#0D9488"/>
+  <g transform="translate(358,116)"><rect width="34" height="34" rx="9.0" fill="#0D9488" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></g></g>
+  <text x="574" y="126" fill="#0D9488" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">01</text>
+  <text x="404" y="138" fill="#0F172A" font-size="15" font-weight="700">Limpieza</text>
+  <text x="360" y="170" fill="#475569" font-size="12.5">Textos, fechas y nulos</text>
+  <text x="360" y="189" fill="#475569" font-size="12.5">Facturas duplicadas</text>
+  <g filter="url(#sombra)"><rect x="340" y="228" width="250" height="104" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="340" y="242" width="4" height="76" rx="2" fill="#D97706"/>
+  <g transform="translate(358,244)"><rect width="34" height="34" rx="9.0" fill="#D97706" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#D97706" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/><circle cx="12" cy="12" r="6.5"/></g></g>
+  <text x="574" y="254" fill="#D97706" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">02</text>
+  <text x="404" y="266" fill="#0F172A" font-size="15" font-weight="700">Moneda única</text>
+  <text x="360" y="298" fill="#475569" font-size="12.5">USD, EUR, CNY y GBP</text>
+  <text x="360" y="317" fill="#475569" font-size="12.5">Conversión a USD</text>
+  <g filter="url(#sombra)"><rect x="650" y="138" width="250" height="168" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="650" y="152" width="4" height="140" rx="2" fill="#4F46E5"/>
+  <g transform="translate(668,154)"><rect width="34" height="34" rx="9.0" fill="#4F46E5" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#4F46E5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></g></g>
+  <text x="884" y="164" fill="#4F46E5" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">03</text>
+  <text x="714" y="176" fill="#0F172A" font-size="15" font-weight="700">Modelo de ventas</text>
+  <text x="670" y="208" fill="#475569" font-size="12.5">Una tabla de ventas</text>
+  <text x="670" y="227" fill="#475569" font-size="12.5">Siete dimensiones</text>
+  <text x="670" y="246" fill="#475569" font-size="12.5">Moneda local y USD</text>
+  <g filter="url(#sombra)"><rect x="960" y="100" width="200" height="104" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="960" y="114" width="4" height="76" rx="2" fill="#2563EB"/>
+  <g transform="translate(978,116)"><rect width="34" height="34" rx="9.0" fill="#2563EB" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></g></g>
+  <text x="1144" y="126" fill="#2563EB" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">04</text>
+  <text x="1024" y="138" fill="#0F172A" font-size="15" font-weight="700">Vistas SQL</text>
+  <text x="980" y="170" fill="#475569" font-size="12.5">Margen, descuentos</text>
+  <text x="980" y="189" fill="#475569" font-size="12.5">y devoluciones</text>
+  <g filter="url(#sombra)"><rect x="960" y="228" width="200" height="104" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="960" y="242" width="4" height="76" rx="2" fill="#0D9488"/>
+  <g transform="translate(978,244)"><rect width="34" height="34" rx="9.0" fill="#0D9488" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><rect x="6" y="11" width="3" height="7" rx="0.6"/><rect x="11" y="6" width="3" height="12" rx="0.6"/><rect x="16" y="9" width="3" height="9" rx="0.6"/></g></g>
+  <text x="1144" y="254" fill="#0D9488" font-size="11" font-weight="700" text-anchor="end" letter-spacing="0.5">05</text>
+  <text x="1024" y="266" fill="#0F172A" font-size="15" font-weight="700">Tableros</text>
+  <text x="980" y="298" fill="#475569" font-size="12.5">Power BI</text>
+  <text x="980" y="317" fill="#475569" font-size="12.5">Tres páginas</text>
+  <path d="M280,210 L300.0,210.0 Q310.0,210 310.0,200.0 L310.0,162.0 Q310.0,152 320.0,152.0 L340,152" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <path d="M280,210 L300.0,210.0 Q310.0,210 310.0,220.0 L310.0,270.0 Q310.0,280 320.0,280.0 L340,280" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <path d="M590,152 L610.0,152.0 Q620.0,152 620.0,162.0 L620.0,195.0 Q620.0,205 630.0,205.0 L650,205" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <path d="M590,280 L610.0,280.0 Q620.0,280 620.0,270.0 L620.0,250.0 Q620.0,240 630.0,240.0 L650,240" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <path d="M900,222 L920.0,222.0 Q930.0,222 930.0,212.0 L930.0,162.0 Q930.0,152 940.0,152.0 L960,152" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <path d="M900,222 L920.0,222.0 Q930.0,222 930.0,232.0 L930.0,270.0 Q930.0,280 940.0,280.0 L960,280" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+</svg>

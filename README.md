@@ -108,7 +108,7 @@ La estructura prevista para el código está en el [detalle técnico](docs/detal
 ## Instalación y uso
 
 ```bash
-git clone https://github.com/GuillermoSuero/analitica-ventas-moda.git
+git clone https://github.com/GuillermoSuero/Proyecto_Retail_Analytics.git analitica-ventas-moda
 cd analitica-ventas-moda
 
 # Disponible cuando se publique el código

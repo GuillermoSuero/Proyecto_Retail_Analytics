@@ -108,7 +108,7 @@ analitica-ventas-moda/
 
 ### 1. Clonar el repositorio y configurar el entorno
 ```bash
-git clone https://github.com/GuillermoSuero/analitica-ventas-moda.git
+git clone https://github.com/GuillermoSuero/Proyecto_Retail_Analytics.git analitica-ventas-moda
 cd analitica-ventas-moda
 
 # Crear y activar entorno virtual

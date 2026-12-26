@@ -1,15 +1,12 @@
+<h1 align="center">Analítica de Ventas</h1>
+<p align="center">Reúne las ventas de una cadena de moda en 7 países, en una sola moneda, para comparar tiendas, márgenes y descuentos</p>
+
 <p align="center">
   <img src="assets/portada.svg" alt="Vendedora ordenando prendas en una tienda de ropa" width="100%">
 </p>
 
-<h1 align="center">Analítica de Ventas para Retail de Moda</h1>
-<p align="center">Reúne las ventas de 7 países en una sola moneda para comparar tiendas, márgenes y descuentos</p>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white" alt="Python: 3.10+">
-  <img src="https://img.shields.io/badge/Polars-ETL-CD792C?logo=polars&logoColor=white" alt="Polars: ETL">
-  <img src="https://img.shields.io/badge/PostgreSQL-15+-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL: 15+">
-  <img src="https://img.shields.io/badge/estado-en%20dise%C3%B1o-F59E0B" alt="estado: en diseño">
+  <img src="assets/logos.svg" alt="Herramientas: Python, Polars, Parquet, PostgreSQL, SQLAlchemy, Power BI" height="56">
 </p>
 
 | Ficha |  |
@@ -22,7 +19,7 @@
 
 ## Contenido
 
-[Resumen](#resumen) · [Problema de negocio](#problema-de-negocio) · [Cómo funciona](#cómo-funciona) · [Arquitectura](#arquitectura) · [Modelo de datos](#modelo-de-datos) · [Indicadores](#indicadores) · [Tecnologías](#tecnologías) · [Estructura](#estructura-del-repositorio) · [Uso](#instalación-y-uso) · [Estado](#estado-del-proyecto) · [Datos](#datos-de-referencia) · [Documentación](#documentación) · [Autor](#autor)
+[Resumen](#resumen) · [Problema de negocio](#problema-de-negocio) · [Proceso](#proceso) · [Arquitectura](#arquitectura) · [Modelo de datos](#modelo-de-datos) · [Indicadores](#indicadores) · [Tecnologías](#tecnologías) · [Estructura](#estructura-del-repositorio) · [Uso](#instalación-y-uso) · [Estado](#estado-del-proyecto) · [Datos](#datos-de-referencia) · [Documentación](#documentación) · [Autor](#autor)
 
 ## Resumen
 
@@ -41,18 +38,27 @@ Cada país reporta en su propia moneda y en archivos separados. Así no se puede
 | ¿Qué categorías son más rentables? | Cruza el precio de venta con el costo de producción |
 | ¿Dónde se concentran las devoluciones? | Mide la tasa por tienda y por producto |
 
-## Cómo funciona
+## Proceso
 
 <p align="center">
-  <img src="assets/diagrama_como_funciona.svg" alt="Cómo funciona: Analítica de Ventas para Retail de Moda" width="100%">
+  <img src="assets/diagrama_proceso.svg" alt="Diagrama de proceso: Analítica de Ventas" width="100%">
 </p>
+
+| Fase | Qué ocurre | Resultado |
+| :--- | :--- | :--- |
+| **1 · Preparación** | Cada país envía sus archivos y se guarda una copia original | Capa Bronze |
+| **2 · Transformación** | Se limpian los datos y se convierten los importes | Capa Silver en dólares |
+| **3 · Control** | Se construye el modelo, se carga y se comprueba | Tablas verificadas |
+| **4 · Análisis** | Gerencia revisa los resultados y decide | Acciones comerciales |
+
+La ficha completa, con responsables, actividades y reglas, está en [docs/proceso.md](docs/proceso.md).
 
 ## Arquitectura
 
 Los datos pasan por tres capas: **Bronze** guarda el archivo original, **Silver** lo limpia y convierte la moneda, y **Gold** lo organiza para el análisis.
 
 <p align="center">
-  <img src="assets/diagrama_arquitectura.svg" alt="Arquitectura: Analítica de Ventas para Retail de Moda" width="100%">
+  <img src="assets/diagrama_arquitectura.svg" alt="Arquitectura: Analítica de Ventas" width="100%">
 </p>
 
 ## Modelo de datos
@@ -60,7 +66,7 @@ Los datos pasan por tres capas: **Bronze** guarda el archivo original, **Silver*
 El importe se conserva en moneda local y en dólares: el primero sirve para auditar cada tienda y el segundo para comparar países.
 
 <p align="center">
-  <img src="assets/diagrama_modelo_datos.svg" alt="Modelo de datos: Analítica de Ventas para Retail de Moda" width="100%">
+  <img src="assets/diagrama_modelo_datos.svg" alt="Modelo de datos: Analítica de Ventas" width="100%">
 </p>
 
 ## Indicadores
@@ -75,6 +81,10 @@ El importe se conserva en moneda local y en dólares: el primero sirve para audi
 Las fórmulas DAX están en el [detalle técnico](docs/detalle_tecnico.md).
 
 ## Tecnologías
+
+<p align="center">
+  <img src="assets/herramientas.svg" alt="Panel de herramientas del proyecto" width="100%">
+</p>
 
 | Tecnología | Para qué se usa | Estado |
 | :--- | :--- | :--- |
@@ -119,10 +129,11 @@ python main.py                            # ejecuta el proceso completo
 
 La cadena, las tiendas y las cifras se usan solo como referencia. No se incluyen datos reales ni información confidencial de ninguna empresa.
 
-La portada es una ilustración de referencia.
+La portada es una ilustración de referencia. Los logos pertenecen a sus respectivos dueños y solo identifican las herramientas usadas.
 
 ## Documentación
 
+- **[Proceso](docs/proceso.md)**: alcance, responsables, actividades, decisiones y excepciones
 - **[Detalle técnico](docs/detalle_tecnico.md)**: capas, conversión de moneda, vistas SQL, medidas DAX y controles de calidad
 
 ## Autor

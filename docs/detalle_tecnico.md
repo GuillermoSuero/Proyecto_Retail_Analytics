@@ -96,7 +96,7 @@ analitica-ventas-moda/
 │   └── retail_analytics.pbix       # Archivo de Power BI con modelo y dashboards
 │
 ├── assets/                         # Diagramas del README (SVG)
-│   ├── diagrama_como_funciona.svg
+│   ├── diagrama_proceso.svg
 │   ├── diagrama_arquitectura.svg
 │   └── diagrama_modelo_datos.svg
 │

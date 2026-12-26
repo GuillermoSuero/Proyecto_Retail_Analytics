@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/portada.jpg" alt="Vendedora ordenando prendas en una tienda de ropa" width="100%">
+  <img src="assets/portada.svg" alt="Vendedora ordenando prendas en una tienda de ropa" width="100%">
 </p>
 
 <h1 align="center">Analítica de Ventas para Retail de Moda</h1>
@@ -119,7 +119,7 @@ python main.py                            # ejecuta el proceso completo
 
 La cadena, las tiendas y las cifras se usan solo como referencia. No se incluyen datos reales ni información confidencial de ninguna empresa.
 
-La foto de portada fue generada con IA y es solo ilustrativa.
+La portada es una ilustración de referencia.
 
 ## Documentación
 

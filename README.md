@@ -1,4 +1,4 @@
-<h1 align="center">Analítica de Ventas</h1>
+<h1 align="center">Proyecto de Inteligencia de Ventas para Moda Internacional</h1>
 <p align="center">Reúne las ventas de una cadena de moda en 7 países, en una sola moneda, para comparar tiendas, márgenes y descuentos</p>
 
 <p align="center">
@@ -41,7 +41,7 @@ Cada país reporta en su propia moneda y en archivos separados. Así no se puede
 ## Proceso
 
 <p align="center">
-  <img src="assets/diagrama_proceso.svg" alt="Diagrama de proceso: Analítica de Ventas" width="100%">
+  <img src="assets/diagrama_proceso.svg" alt="Diagrama de proceso: Proyecto de Inteligencia de Ventas para Moda Internacional" width="100%">
 </p>
 
 | Fase | Qué ocurre | Resultado |
@@ -58,7 +58,7 @@ La ficha completa, con responsables, actividades y reglas, está en [docs/proces
 Los datos pasan por tres capas: **Bronze** guarda el archivo original, **Silver** lo limpia y convierte la moneda, y **Gold** lo organiza para el análisis.
 
 <p align="center">
-  <img src="assets/diagrama_arquitectura.svg" alt="Arquitectura: Analítica de Ventas" width="100%">
+  <img src="assets/diagrama_arquitectura.svg" alt="Arquitectura: Proyecto de Inteligencia de Ventas para Moda Internacional" width="100%">
 </p>
 
 ## Modelo de datos
@@ -66,7 +66,7 @@ Los datos pasan por tres capas: **Bronze** guarda el archivo original, **Silver*
 El importe se conserva en moneda local y en dólares: el primero sirve para auditar cada tienda y el segundo para comparar países.
 
 <p align="center">
-  <img src="assets/diagrama_modelo_datos.svg" alt="Modelo de datos: Analítica de Ventas" width="100%">
+  <img src="assets/diagrama_modelo_datos.svg" alt="Modelo de datos: Proyecto de Inteligencia de Ventas para Moda Internacional" width="100%">
 </p>
 
 ## Indicadores
